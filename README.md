@@ -1,5 +1,5 @@
 ---
-title: MedBot Flask
+title: MedBot
 emoji: "🩺"
 colorFrom: gray
 colorTo: gray
@@ -7,9 +7,9 @@ sdk: docker
 app_port: 7860
 ---
 
-# MedBot Flask
+# MedBot
 
-MedBot Flask is a lightweight web app that lets users ask medical questions in a chat interface.
+MedBot is a lightweight web app that lets users ask medical questions in a chat interface.
 It uses a LoRA adapter on top of the base model `EleutherAI/gpt-neox-20b` with 4-bit quantized inference.
 
 ## What the model does
